@@ -1,2 +1,4 @@
+*.pkl filter=lfs diff=lfs merge=lfs -text
+*.npz filter=lfs diff=lfs merge=lfs -text
 models/smplx/*.pkl filter=lfs diff=lfs merge=lfs -text
 models/smplx/*.npz filter=lfs diff=lfs merge=lfs -text
