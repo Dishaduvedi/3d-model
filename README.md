@@ -133,29 +133,4 @@ If you find this Model & Software useful in your research we would kindly ask yo
 }
 ```
 
-## Acknowledgments
-
-### LBFGS with Strong Wolfe Line Search
-
-The LBFGS optimizer with Strong Wolfe Line search is taken from this [Pytorch pull request](https://github.com/pytorch/pytorch/pull/8824). Special thanks to 
-[Du Phan](https://github.com/fehiepsi) for implementing this. 
-We will update the repository once the pull request is merged.
-
-### Sample Images Credits
-
-data/images/sample_image1.jpg
-
-- author: [Jan Jespersen](https://www.flickr.com/photos/tringa/2731467555/)
-- license: https://creativecommons.org/licenses/by-nc/2.0/
-
-data/images/sample_image2.jpg
-- source: https://pixabay.com/photos/brunette-full-body-whole-person-487061/
-- license: https://pixabay.com/service/license/
-
-## Contact
-The code of this repository was implemented by [Vassilis Choutas](mailto:vassilis.choutas@tuebingen.mpg.de) and
-[Georgios Pavlakos](mailto:pavlakos@seas.upenn.edu).
-
-For questions, please contact [smplx@tue.mpg.de](mailto:smplx@tue.mpg.de). 
-
 For commercial licensing (and all related questions for business applications), please contact [ps-licensing@tue.mpg.de](mailto:ps-licensing@tue.mpg.de).
